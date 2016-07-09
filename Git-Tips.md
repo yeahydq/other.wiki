@@ -25,3 +25,8 @@ http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b0
 总之，就是让这个文件回到最近一次git commit或git add时的状态。
 
 
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+关联后，使用命令git push -u origin master第一次推送master分支的所有内容；
+
+此后，每次本地提交后，只要有必要，就可以使用命令git push origin master推送最新修改；
+
