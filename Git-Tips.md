@@ -32,4 +32,17 @@ http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b0
 
 ============
 让Git显示颜色，会让命令输出看起来更醒目：
+
 git config --global color.ui true
+
+===================
+如果你确实想添加该文件，可以用-f强制添加到Git：
+
+$ git add -f App.class
+
+或者你发现，可能是.gitignore写得有问题，需要找出来到底哪个规则写错了，可以用git check-ignore命令检查：
+
+$ git check-ignore -v App.class
+.gitignore:3:*.class    App.class
+
+Git会告诉我们，.gitignore的第3行规则忽略了该文件，于是我们就可以知道应该修订哪个规则。
