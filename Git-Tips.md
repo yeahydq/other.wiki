@@ -30,3 +30,6 @@ http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b0
 
 此后，每次本地提交后，只要有必要，就可以使用命令git push origin master推送最新修改；
 
+============
+让Git显示颜色，会让命令输出看起来更醒目：
+git config --global color.ui true
